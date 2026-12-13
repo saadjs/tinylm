@@ -1,8 +1,8 @@
 {
-  "projectName": "start-app",
+  "projectName": "tinylm",
   "mode": "file-router",
   "typescript": true,
-  "packageManager": "pnpm",
+  "packageManager": "npm",
   "git": true,
   "install": true,
   "intent": false,

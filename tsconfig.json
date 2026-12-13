@@ -2,6 +2,7 @@
   "include": [
     "**/*.ts",
     "**/*.tsx",
+    "src/engine/*.js",
     "eslint.config.js",
     "prettier.config.js",
     "vite.config.ts"
@@ -10,8 +11,8 @@
     "target": "ES2022",
     "jsx": "react-jsx",
     "module": "ESNext",
-    "lib": ["ES2022", "DOM", "DOM.Iterable"],
-    "types": ["vite/client"],
+    "lib": ["ES2023", "DOM", "DOM.Iterable"],
+    "types": ["vite/client","node"],
     "paths": {
       "@/*": ["./src/*"]
     },
@@ -21,6 +22,7 @@
     "allowImportingTsExtensions": true,
     "verbatimModuleSyntax": true,
     "noEmit": true,
+    "allowJs": true,
 
     /* Linting */
     "skipLibCheck": true,

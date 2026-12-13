@@ -14,3 +14,10 @@ todos.json
 
 # typescript
 *.tsbuildinfo
+.offline/
+test-results/
+playwright-report/
+*.tinylm
+*.jsonl
+*.ndjson
+*.local.*
