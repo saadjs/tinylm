@@ -20,6 +20,7 @@ export default [
       "eslint.config.js",
       ".prettierrc",
       "dist/**",
+      ".cloudflare/**",
       ".offline/**",
       "playwright-report/**",
       "test-results/**",

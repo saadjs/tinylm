@@ -15,7 +15,9 @@
     "check": "prettier --check \"**/*.{ts,tsx,js,jsx,css,html}\"",
     "typecheck": "tsc --noEmit",
     "test:trainer": "playwright test -c playwright.trainer.config.ts",
-    "build:trainer": "zig cc -target wasm32-freestanding -O3 -msimd128 -ffast-math -nostdlib -Wl,--no-entry -Wl,--export=init -Wl,--export=parameters -Wl,--export=buffer -Wl,--export=sequence -Wl,--export=accumulate -Wl,--export=update -Wl,--strip-all trainer/gru.c -o src/engine/gru.wasm"
+    "build:trainer": "zig cc -target wasm32-freestanding -O3 -msimd128 -ffast-math -nostdlib -Wl,--no-entry -Wl,--export=init -Wl,--export=parameters -Wl,--export=buffer -Wl,--export=sequence -Wl,--export=accumulate -Wl,--export=update -Wl,--strip-all trainer/gru.c -o src/engine/gru.wasm",
+    "build:static": "vite build && node scripts/prerender.mjs",
+    "deploy": "npm run build:static && cf deploy dist/client"
   },
   "dependencies": {
     "@fontsource-variable/fredoka": "^5.3.1",
